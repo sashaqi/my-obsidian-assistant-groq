@@ -1,0 +1,23 @@
+[project]
+name = "my-obsidian-assistant"
+version = "0.1.0"
+description = "Local-first agentic RAG assistant over an Obsidian vault"
+requires-python = ">=3.11"
+dependencies = [
+    "llama-index-core>=0.11",
+    "llama-index-llms-anthropic>=0.3",
+    "llama-index-llms-google-genai>=0.9",
+    "llama-index-llms-groq>=0.5",
+    "llama-index-embeddings-huggingface>=0.3",
+    "sentence-transformers>=3.0",
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "python-dotenv>=1.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = []

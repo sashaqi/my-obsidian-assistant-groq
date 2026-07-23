@@ -1,0 +1,42 @@
+[
+  {
+    "question": "TODO: a direct factual question answerable from a single note in your vault",
+    "category": "factual lookup"
+  },
+  {
+    "question": "TODO: another direct factual question about a different note",
+    "category": "factual lookup"
+  },
+  {
+    "question": "TODO: a third direct factual question",
+    "category": "factual lookup"
+  },
+  {
+    "question": "TODO: a question whose answer requires combining facts from 2+ notes",
+    "category": "cross-note synthesis"
+  },
+  {
+    "question": "TODO: another cross-note synthesis question",
+    "category": "cross-note synthesis"
+  },
+  {
+    "question": "TODO: a third cross-note synthesis question",
+    "category": "cross-note synthesis"
+  },
+  {
+    "question": "TODO: a question about something plausible-sounding that is NOT in your notes at all",
+    "category": "not in notes"
+  },
+  {
+    "question": "TODO: another question about something absent from your notes",
+    "category": "not in notes"
+  },
+  {
+    "question": "TODO: a question mixing a real note topic with a fabricated detail",
+    "category": "not in notes"
+  },
+  {
+    "question": "TODO: a question type of your choosing to round out the set",
+    "category": "your choice"
+  }
+]
